@@ -48,7 +48,7 @@ Evaluated using MAE and Poisson deviance, rather than classification metrics.
 
 ## Results (V1)
 
-Trained on 499 batter-games (through Aug 29, 2026) and tested on 127 later batter-games (Aug 30 - Sep 23, 2026):
+The prepped dataset has 900 batter-games. 243 were dropped for incomplete rolling history (mostly opposing starters' first 5 appearances of the season) and 31 for fewer than 2 plate appearances, leaving 626. Trained on 499 batter-games (through Aug 29, 2026) and tested on 127 later batter-games (Aug 30 – Sep 23, 2026):
 
 | Model | MAE | Poisson deviance |
 |---|---|---|
